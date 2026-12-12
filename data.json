@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T13:00:43.840887+00:00",
+  "fetched_at": "2026-12-12T13:10:05.584104+00:00",
   "stocks": [
     {
       "id": "WEB",
@@ -134,7 +134,7 @@
       "high_52w": 1772.5,
       "low_52w": 1004.2,
       "change_3m_pct": -9.5,
-      "market_cap": "₹16,266 Cr",
+      "market_cap": "₹16,316 Cr",
       "last_close_date": "2026-12-11",
       "sparkline": [
         {
@@ -244,11 +244,11 @@
       "subtitle": "Hotelbeds·Bedsonline 모회사",
       "currency": "EUR",
       "symbol": "€",
-      "price": 6.89,
+      "price": 6.76,
       "high_52w": 8.84,
       "low_52w": 5.88,
-      "change_3m_pct": -4.1,
-      "market_cap": "€1.65B",
+      "change_3m_pct": -5.8,
+      "market_cap": "€1.62B",
       "last_close_date": "2026-12-11",
       "sparkline": [
         {
@@ -309,7 +309,7 @@
         },
         {
           "date": "2026-12-11",
-          "price": 6.885
+          "price": 6.765
         }
       ],
       "news": [
