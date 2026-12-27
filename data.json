@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T03:59:37.293917+00:00",
+  "fetched_at": "2026-12-27T03:42:51.603369+00:00",
   "stocks": [
     {
       "id": "WEB",
@@ -10,7 +10,7 @@
       "currency": "AUD",
       "symbol": "A$",
       "price": 2.86,
-      "high_52w": 4.94,
+      "high_52w": 4.93,
       "low_52w": 2.17,
       "change_3m_pct": -17.1,
       "market_cap": "A$1.03B",
@@ -134,7 +134,7 @@
       "high_52w": 1772.5,
       "low_52w": 1004.2,
       "change_3m_pct": -12.5,
-      "market_cap": "₹15,801 Cr",
+      "market_cap": "₹15,808 Cr",
       "last_close_date": "2026-12-24",
       "sparkline": [
         {
